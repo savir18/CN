@@ -1,6 +1,6 @@
 # Protocol Lab: Computer Networks project
 
-Roll no. team34. A browser dashboard of interactive experiments that follow the Computer Networks syllabus.
+Team 34. A browser dashboard of interactive experiments that follow the Computer Networks syllabus.
 Plain HTML, CSS and JavaScript. No frameworks, no build step, no server, no internet needed.
 
 ## Run it
